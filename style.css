@@ -64,6 +64,7 @@ a:hover{
     color: #593d3b;
 }
 
+
 footer{
     background-color: #593d3b;
     color: white;
@@ -90,4 +91,16 @@ footer{
 .contact button:hover{
     background-color: #7a5552;
     transform: scale(1.1);
+}
+
+.header-content a {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.header-content a img {
+    width: 30px;
+    height: 30px;
 }
