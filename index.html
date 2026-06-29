@@ -7,58 +7,63 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 class="Curriculum">Curriculum Vitae</h1>
+    <h1 class="curriculum-title">Curriculum Vitae</h1>
     <header>
         <div class="header-content">
-            <img src="image/photo.jpeg" alt="Profile Photo">
+            <img class="profile-photo" src="image/photo.jpeg" alt="Profile Photo">
             <div class="info">
                 <h2>Saja Khalil Hassan Dababsah</h2>
-                <h2>Address: Tarqumiyah</h2>
-                <h2>Phone: 0594181127</h2>
+                <p>Address: Tarqumiyah</p>
+                <p>
+                    Phone:
+                    <a href="tel:0594181127">0594181127</a>
+                </p>
+                <p>
+                    Email:
+                    <a href="mailto:sajastart14@gmail.com">
+                        sajastart14@gmail.com
+                    </a>
+                </p>
 
-                <h2>Contact Links:</h2>
-                <a href="https://www.linkedin.com/in/saja-d-3188822b6/"  target="_blank" rel="noopener noreferrer">
-                    <img src="icon/linkedin.png" alt="Linkedin Icon">
-                    LinkedIn
-                </a> &nbsp;
+                <h3>Contact Links</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/saja-d-3188822b6/" target="_blank" rel="noopener noreferrer">
+                        <img class="social-icon" src="icon/linkedin.png" alt="LinkedIn icon">
+                        LinkedIn
+                    </a>
 
-                <a href="https://www.instagram.com/sajadababsah?igsh=MWE1aDQ3MmU0amwzMQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
-                    <img src="icon/instagram.png" alt="Instagram Icon">
-                    Instagram
-                </a> &nbsp;
+                    <a href="https://www.instagram.com/sajadababsah?igsh=MWE1aDQ3MmU0amwzMQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                        <img class="social-icon" src="icon/instagram.png" alt="Instagram icon">
+                        Instagram
+                    </a>
 
-                <a href="https://www.facebook.com/share/1MDmJ57vpa/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
-                    <img src="icon/facebook.png" alt="Facebook Icon">
-                    Facebook
-                </a> &nbsp;                
+                    <a href="https://www.facebook.com/share/1MDmJ57vpa/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+                        <img class="social-icon" src="icon/facebook.png" alt="Facebook icon">
+                        Facebook
+                    </a>
+                </div>
             </div>
         </div>
     </header>
 
     <main>
-        <div class="about">
-            <h2>About Me</h2>
+        <section class="about">
+            <h2>Professional Summary</h2>
             <p>
                 Hello! My name is Saja. I am a Computer Science student at Hebron University.
-                <br>
                 I am interested in programming, web development, and cybersecurity.
-                <br>
                 I enjoy learning new technologies and improving my skills through practice and projects.
             </p>
-        </div>
+        </section>
 
-        <div class="education">
+        <section class="education">
             <h2>Education</h2>
-            <p>
-                Scientific Branch Tawjihi
-                <br>
-                Bachelor’s Degree in Computer Science Hebron University
-                <br>
-                (Third Year - Expected Graduation: 2027)
-            </p>
-        </div>
+            <p><strong>Scientific Branch Tawjihi</strong></p>
+            <p><strong>Bachelor’s Degree in Computer Science</strong> - Hebron University</p>
+            <p>Third Year - Expected Graduation: 2027</p>
+        </section>
 
-        <div class="technical-skills">
+        <section class="technical-skills">
             <h2>Technical Skills</h2>
             <ul>
                 <li>SQL (Basic Knowledge)</li>
@@ -66,9 +71,9 @@
                 <li>HTML & CSS</li>
                 <li>Data Analysis (Basics)</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="soft-skills">
+        <section class="soft-skills">
             <h2>Soft Skills</h2>
             <ul>
                 <li>Photography</li>
@@ -78,9 +83,9 @@
                 <li>Creativity</li>
                 <li>Time Management</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="courses">
+        <section class="courses">
             <h2>Certificates & Courses</h2>
             <ul>
                 <li>60-hours Beginner Problem-solving Training (Gaza Sky Geeks)</li>
@@ -88,18 +93,18 @@
                 <li>SOC Fundamentals Course – FEB</li>
                 <li>Data Structure Course</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="languages">
+        <section class="languages">
             <h2>Languages</h2>
             <ul>
                 <li>Arabic: Native</li>
-                <li>English: Intermediate(improving through practice and study)</li>
+                <li>English: Intermediate (improving through practice and study)</li>
                 <li>Italian: Learning the Basics</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="interests">
+        <section class="interests">
             <h2>Interests</h2>
             <ul>
                 <li>Programming and Problem Solving</li>
@@ -109,16 +114,23 @@
                 <li>Self-development</li>
                 <li>Learning New Skills</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="contact">
-            <a href="https://www.instagram.com/sajadababsah?igsh=MWE1aDQ3MmU0amwzMQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
-            <button>Contact Me</button>
+        <section class="projects">
+            <h2>Projects</h2>
+            <ul>
+                <li>Personal CV Website using HTML & CSS</li>
+                <li>Basic Programming Exercises using Python, C++, and JavaScript</li>
+            </ul>
+        </section>
+
+        <section class="contact">
+            <a href="https://www.instagram.com/sajadababsah?igsh=MWE1aDQ3MmU0amwzMQ%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                Contact Me
             </a>
-        </div>
-
+        </section>
     </main>
-    
+
     <footer>
         <p>© 2026 Saja Khalil Hassan Dababsah</p>
     </footer>
